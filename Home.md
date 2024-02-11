@@ -1,3 +1,7 @@
-# Welcome to the first_training wiki!
+# nadpis
 
-# 
+## nadpis úroveň 2
+
+**toto bude bold**
+
+
