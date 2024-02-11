@@ -1,1 +1,1 @@
-Welcome to the first_training wiki!
+#Welcome to the first_training wiki!
