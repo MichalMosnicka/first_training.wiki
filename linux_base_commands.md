@@ -29,4 +29,28 @@ michal@debian:~/data/first_training.wiki$ ip a
 
 ## Instalace a správa balíků
 
+## Verzovaci system git
 
+Uložení nové verze souboru na githup z lokálního repository
+```text
+git commint -a - provede commit změn do lokálniho repository
+git push - provede přenesení aktuálního lokálního repository na vzdálený git server (githup)
+```
+
+git status - zobrazí status aktuálního stavu
+```text
+michal@debian:~/data/first_training.wiki$ git status
+On branch master
+Your branch is up to date with 'origin/master'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+    modified:   linux_base_commands.md
+
+no changes added to commit (use "git add" and/or "git commit -a")
+```
+
+git add - přidání nového souboru do repository
+
+git rm - odebrání soubory z repository
