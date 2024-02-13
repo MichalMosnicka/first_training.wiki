@@ -4,6 +4,23 @@
 
 ## Uživatelé a přístupová práva
 
+**su**
+změna uživatele
+
+```text
+michal@debian:~$ su
+Password: 
+root@debian:/home/michal#
+```
+
+**su -l**
+změna uživatele včetně načtení profilů
+
+```text
+michal@debian:~$ su -l
+Password: 
+root@debian:~# 
+```
 ## Procesy
 
 
