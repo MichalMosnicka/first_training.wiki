@@ -37,6 +37,15 @@ michal@debian:~$ cd data/first_training.wiki/
 michal@debian:~/data/first_training.wiki$ 
 ```
 
+**pwd**
+Napíše kde se nacházím
+
+```text
+michal@debian:~/Desktop$ pwd
+/home/michal/Desktop
+michal@debian:~/Desktop$
+```
+
 **ls**
 vypíše obsah adresáře
 
@@ -143,16 +152,6 @@ Password:
 root@debian:~# 
 ```
 ## Procesy
-
-
-**pwd**
-Napíše kde se nacházím
-
-```text
-michal@debian:~/Desktop$ pwd
-/home/michal/Desktop
-michal@debian:~/Desktop$
-```
 
 
 **ps**
