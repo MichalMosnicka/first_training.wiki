@@ -59,8 +59,9 @@ tmpfs                        1.6G   92K  1.6G   1% /run/user/1000
 ```
 
 **more**
-**cat** vypíše obsah souboru
+**cat** 
 **less**
+vypíše obsah souboru
 
 ```text
 michal@debian:~/data/first_training.wiki$ more linux_base_commands.md 
