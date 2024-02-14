@@ -1,6 +1,6 @@
 # Základní linuxové příkazy
 
-**man**
+* **man**
 manuálové stránky 
 
 ```text
@@ -21,7 +21,7 @@ SYNOPSIS
 
 ## Souborový systém a adresářová struktura
 
-**grep**
+* **grep**
 vyhledává vzory v jednotlivých složkách 
 
 ```text
@@ -29,7 +29,7 @@ michal@debian:~$ ps -ef|grep michal//
 michal      4966    2949  0 09:28 pts/0    00:00:00 grep michal//
 ```
 
-**cd**
+* **cd**
 slouží k pohybu v a adresářích
 
 ```text
@@ -37,7 +37,7 @@ michal@debian:~$ cd data/first_training.wiki/
 michal@debian:~/data/first_training.wiki$ 
 ```
 
-**pwd**
+* **pwd**
 Napíše v jakém adresáři se nacházím
 
 ```text
@@ -46,7 +46,7 @@ michal@debian:~/Desktop$ pwd
 michal@debian:~/Desktop$
 ```
 
-**ls**
+* **ls**
 vypíše obsah adresáře
 
 ```text
@@ -55,7 +55,7 @@ data  Desktop  Documents  Downloads  Music  Pictures  Public  Templates  test1  
 
 ```
 
-**ls -l**
+* **ls -l**
 vypíše obsah adresáře a použije formát dlouhého výpisu
 
 ```text
@@ -76,7 +76,7 @@ drwxr-xr-x 2 michal michal 4096 Feb 12 10:15 Videos
 
 ```
 
-**df** 
+* **df** 
 využití filesystemu
 
 ```text
@@ -94,7 +94,7 @@ tmpfs                            5120       8      5112   1% /run/lock
 /dev/nvme0n1p1                 523248    5972    517276   2% /boot/efi
 tmpfs                         1615528      92   1615436   1% /run/user/1000
 ```
-**df -h**
+* **df -h**
 přepíše využití filesystemu na čitelnější jednotky
 
 ```text
@@ -113,11 +113,11 @@ tmpfs                        5.0M  8.0K  5.0M   1% /run/lock
 tmpfs                        1.6G   92K  1.6G   1% /run/user/1000
 ```
 
-**more** vypíše obsah souboru
+* **more** vypíše obsah souboru
 
-**cat** vypíše obsah souboru
+* **cat** vypíše obsah souboru
 
-**less** vypíše obsah souboru
+* **less** vypíše obsah souboru
 
 
 ```text
@@ -126,7 +126,7 @@ michal@debian:~/data/first_training.wiki$ more linux_base_commands.md
 
 ## Uživatelé a přístupová práva
 
-**id**
+* **id**
 informace o uživateli
 
 ```text
@@ -134,7 +134,7 @@ michal@debian:~$ id
 uid=1000(michal) gid=1000(michal) groups=1000(michal),24(cdrom),25(floppy),29(audio),30(dip),44(video),46(plugdev),100(users),106(netdev),112(bluetooth),114(lpadmin),117(scanner)
 ```
 
-**su**
+* **su**
 změna uživatele
 
 ```text
@@ -143,7 +143,7 @@ Password:
 root@debian:/home/michal#
 ```
 
-**su -l**
+* **su -l**
 změna uživatele včetně načtení profilů
 
 ```text
@@ -154,7 +154,7 @@ root@debian:~#
 ## Procesy
 
 
-**ps**
+* **ps**
 vypíše všechy v tu chcíly běžící procesy
 
 ```text
@@ -163,7 +163,7 @@ vypíše všechy v tu chcíly běžící procesy
    3685 pts/1    00:00:00 ps
 ```
 
-**ps -ef**
+* **ps -ef**
 vypíše veškeré procesy které proběhly od bootu 
 
 ```text
@@ -201,7 +201,7 @@ root          31       2  0 15:21 ?        00:00:00 [ksoftirqd/3]
 
 ## Networking
 
-**ip a**
+* **ip a**
 Výpis konfigurace sítě
 
 ```text
@@ -219,7 +219,7 @@ michal@debian:~/data/first_training.wiki$ ip a
     inet6 fe80::b2dc:efff:fec4:f423/64 scope link noprefixroute
        valid_lft forever preferred_lft forever
 ```
-**ip r**
+* **ip r**
 výpis z rootovací tabulky
 
 ```text
@@ -228,7 +228,7 @@ default via 10.0.0.138 dev wlp0s20f3 proto dhcp src 10.0.0.89 metric 600
 10.0.0.0/24 dev wlp0s20f3 proto kernel scope link src 10.0.0.89 metric 600 
 169.254.0.0/16 dev wlp0s20f3 scope link metric 1000 
 ```
-**ssh -l jmeno ip**
+* **ssh -l jmeno ip**
 vzdálené přihlášní k serveru pomocí ssh klienta
 
 ```text
@@ -243,22 +243,22 @@ Last login: Wed Feb 14 02:56:41 2024
 
 ## Instalace a správa balíků
 
-**apt install název balíčku**
+* **apt install název balíčku**
 nainstaluje daný balíček
 
-**apt upgrade název balíčku**
+* **apt upgrade název balíčku**
 vylepší daný balíček
 
-**apt remove název balíčku**
+* **apt remove název balíčku**
 odstraní daný balíček
 
-**apt search název balíčku**
+* **apt search název balíčku**
 vyhledá daný balíček
 
-**apt list --installed**
+* **apt list --installed**
 vytvoří seznam instalovaných balíčků
 
-**apt list --upgradeable**
+* **apt list --upgradeable**
 vytvoří seznam možně vylepšitelných balíčků 
 
 ## Verzovací system git
@@ -268,7 +268,8 @@ Uložení nové verze souboru na githup z lokálního repository
 git commint -a - provede commit změn do lokálniho repository
 git push - provede přenesení aktuálního lokálního repository na vzdálený git server (githup)
 ```
-git status - zobrazí status aktuálního stavu
+* **git status** 
+zobrazí status aktuálního stavu
 ```text
 michal@debian:~/data/first_training.wiki$ git status
 On branch master
@@ -282,9 +283,11 @@ Changes not staged for commit:
 no changes added to commit (use "git add" and/or "git commit -a")
 ```
 
-git add - přidání nového souboru do repository
+* **git add**
+přidání nového souboru do repository
 
-git rm - odebrání soubory z repository
+* **git rm** 
+odebrání soubory z repository
 
 
 
