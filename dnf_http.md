@@ -12,13 +12,13 @@
  -nainstaluj balík httpd
  
  * **systemctl status httpd**
- -zjisti aktuální stav systému
+ -zjisti aktuální stav služby
  
  * **systemctl start httpd**
- -zapni systém
+ -zapni služby
  
  * **systemctl status httpd**
- -zjisti aktuální stav systému
+ -zjisti aktuální stav služby
  
  * **firewall-cmd --state**
  -zjisti zda je firewall aktivní
