@@ -38,7 +38,7 @@ michal@debian:~/data/first_training.wiki$
 ```
 
 **pwd**
-Napíše kde se nacházím
+Napíše v jakém adresáři se nacházím
 
 ```text
 michal@debian:~/Desktop$ pwd
