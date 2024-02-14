@@ -1,5 +1,24 @@
 # Základní linuxové příkazy
 
+**man**
+manuálové stránky 
+
+```text
+michal@debian:~$ man man
+
+NAME
+       man - an interface to the system reference manuals
+
+SYNOPSIS
+       man [man options] [[section] page ...] ...
+       man -k [apropos options] regexp ...
+       man -K [man options] [section] term ...
+       man -f [whatis options] page ...
+       man -l [man options] file ...
+       man -w|-W [man options] page ...
+
+```
+
 ## Souborový systém a adresářová struktura
 
 **df** 
@@ -39,6 +58,13 @@ tmpfs                        5.0M  8.0K  5.0M   1% /run/lock
 tmpfs                        1.6G   92K  1.6G   1% /run/user/1000
 ```
 
+**more**
+**cat** vypíše obsah souboru
+**less**
+
+```text
+michal@debian:~/data/first_training.wiki$ more linux_base_commands.md 
+```
 
 ## Uživatelé a přístupová práva
 
@@ -390,9 +416,18 @@ default via 10.0.0.138 dev wlp0s20f3 proto dhcp src 10.0.0.89 metric 600
 10.0.0.0/24 dev wlp0s20f3 proto kernel scope link src 10.0.0.89 metric 600 
 169.254.0.0/16 dev wlp0s20f3 scope link metric 1000 
 ```
+**ssh -l jmeno ip**
+vzdálené přihlášní k serveru pomocí ssh klienta
 
+```text
+michal@debian:~$ ssh -l root 192.168.122.80
+root@192.168.122.80's password: 
+Activate the web console with: systemctl enable --now cockpit.socket
 
+Last login: Wed Feb 14 02:56:41 2024
+[root@localhost ~]# 
 
+```
 
 ## Instalace a správa balíků
 
