@@ -18,7 +18,7 @@
  -zapni služby
  
  * **systemctl status httpd**
- -zjisti aktuální stav služby
+ -zjisti aktuální stav službyt
  
  * **firewall-cmd --state**
  -zjisti zda je firewall aktivní
