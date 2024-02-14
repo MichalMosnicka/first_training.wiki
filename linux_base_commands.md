@@ -478,6 +478,24 @@ Last login: Wed Feb 14 02:56:41 2024
 
 ## Instalace a správa balíků
 
+**apt install název balíčku**
+nainstaluje daný balíček
+
+**apt upgrade název balíčku**
+vylepší daný balíček
+
+**apt remove název balíčku**
+odstraní daný balíček
+
+**apt search název balíčku**
+vyhledá daný balíček
+
+**apt list --installed**
+vytvoří seznam instalovaných balíčků
+
+**apt list --upgradeable**
+vytvoří seznam možně vylepšitelných balíčků 
+
 ## Verzovací system git
 
 Uložení nové verze souboru na githup z lokálního repository
