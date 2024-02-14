@@ -21,6 +21,14 @@ SYNOPSIS
 
 ## Souborový systém a adresářová struktura
 
+**grep**
+vyhledává vzory v jednotlivých složkách 
+
+```text
+michal@debian:~$ ps -ef|grep michal//
+michal      4966    2949  0 09:28 pts/0    00:00:00 grep michal//
+```
+
 **cd**
 slouží k pohybu v a adresářích
 
