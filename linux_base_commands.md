@@ -47,7 +47,7 @@ michal@debian:~/Desktop$
 ```
 
 * **ls**
-vypíše obsah adresáře
+-vypíše obsah adresáře
 
 ```text
 michal@debian:~$ ls
@@ -56,7 +56,7 @@ data  Desktop  Documents  Downloads  Music  Pictures  Public  Templates  test1  
 ```
 
 * **ls -l**
-vypíše obsah adresáře a použije formát dlouhého výpisu
+-vypíše obsah adresáře a použije formát dlouhého výpisu
 
 ```text
 michal@debian:~$ ls -l
@@ -77,7 +77,7 @@ drwxr-xr-x 2 michal michal 4096 Feb 12 10:15 Videos
 ```
 
 * **df** 
-využití filesystemu
+-využití filesystemu
 
 ```text
 michal@debian:~$ df
@@ -95,7 +95,7 @@ tmpfs                            5120       8      5112   1% /run/lock
 tmpfs                         1615528      92   1615436   1% /run/user/1000
 ```
 * **df -h**
-přepíše využití filesystemu na čitelnější jednotky
+-přepíše využití filesystemu na čitelnější jednotky
 
 ```text
 michal@debian:~$ df -h
@@ -113,11 +113,11 @@ tmpfs                        5.0M  8.0K  5.0M   1% /run/lock
 tmpfs                        1.6G   92K  1.6G   1% /run/user/1000
 ```
 
-* **more** vypíše obsah souboru
+* **more** -vypíše obsah souboru
 
-* **cat** vypíše obsah souboru
+* **cat** -vypíše obsah souboru
 
-* **less** vypíše obsah souboru
+* **less** -vypíše obsah souboru
 
 
 ```text
@@ -127,7 +127,7 @@ michal@debian:~/data/first_training.wiki$ more linux_base_commands.md
 ## Uživatelé a přístupová práva
 
 * **id**
-informace o uživateli
+-informace o uživateli
 
 ```text
 michal@debian:~$ id
@@ -135,7 +135,7 @@ uid=1000(michal) gid=1000(michal) groups=1000(michal),24(cdrom),25(floppy),29(au
 ```
 
 * **su**
-změna uživatele
+-změna uživatele
 
 ```text
 michal@debian:~$ su
@@ -144,7 +144,7 @@ root@debian:/home/michal#
 ```
 
 * **su -l**
-změna uživatele včetně načtení profilů
+-změna uživatele včetně načtení profilů
 
 ```text
 michal@debian:~$ su -l
@@ -155,7 +155,7 @@ root@debian:~#
 
 
 * **ps**
-vypíše všechy v tu chcíly běžící procesy
+-vypíše všechy v tu chcíly běžící procesy
 
 ```text
   PID TTY          TIME CMD
@@ -164,7 +164,7 @@ vypíše všechy v tu chcíly běžící procesy
 ```
 
 * **ps -ef**
-vypíše veškeré procesy které proběhly od bootu 
+-vypíše veškeré procesy které proběhly od bootu 
 
 ```text
 UID          PID    PPID  C STIME TTY          TIME CMD
@@ -202,7 +202,7 @@ root          31       2  0 15:21 ?        00:00:00 [ksoftirqd/3]
 ## Networking
 
 * **ip a**
-Výpis konfigurace sítě
+-Výpis konfigurace sítě
 
 ```text
 michal@debian:~/data/first_training.wiki$ ip a
@@ -220,7 +220,7 @@ michal@debian:~/data/first_training.wiki$ ip a
        valid_lft forever preferred_lft forever
 ```
 * **ip r**
-výpis z rootovací tabulky
+-výpis z rootovací tabulky
 
 ```text
 michal@debian:~$ ip r
@@ -229,7 +229,7 @@ default via 10.0.0.138 dev wlp0s20f3 proto dhcp src 10.0.0.89 metric 600
 169.254.0.0/16 dev wlp0s20f3 scope link metric 1000 
 ```
 * **ssh -l jmeno ip**
-vzdálené přihlášní k serveru pomocí ssh klienta
+-vzdálené přihlášní k serveru pomocí ssh klienta
 
 ```text
 michal@debian:~$ ssh -l root 192.168.122.80
@@ -244,22 +244,22 @@ Last login: Wed Feb 14 02:56:41 2024
 ## Instalace a správa balíků
 
 * **apt install název balíčku**
-nainstaluje daný balíček
+-nainstaluje daný balíček
 
 * **apt upgrade název balíčku**
-vylepší daný balíček
+-vylepší daný balíček
 
 * **apt remove název balíčku**
-odstraní daný balíček
+-odstraní daný balíček
 
 * **apt search název balíčku**
-vyhledá daný balíček
+-vyhledá daný balíček
 
 * **apt list --installed**
-vytvoří seznam instalovaných balíčků
+-vytvoří seznam instalovaných balíčků
 
 * **apt list --upgradeable**
-vytvoří seznam možně vylepšitelných balíčků 
+-vytvoří seznam možně vylepšitelných balíčků 
 
 ## Verzovací system git
 
@@ -269,7 +269,7 @@ git commint -a - provede commit změn do lokálniho repository
 git push - provede přenesení aktuálního lokálního repository na vzdálený git server (githup)
 ```
 * **git status** 
-zobrazí status aktuálního stavu
+-zobrazí status aktuálního stavu
 ```text
 michal@debian:~/data/first_training.wiki$ git status
 On branch master
@@ -284,10 +284,10 @@ no changes added to commit (use "git add" and/or "git commit -a")
 ```
 
 * **git add**
-přidání nového souboru do repository
+-přidání nového souboru do repository
 
 * **git rm** 
-odebrání soubory z repository
+-odebrání soubory z repository
 
 
 
