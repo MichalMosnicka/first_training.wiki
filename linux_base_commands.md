@@ -104,10 +104,12 @@ tmpfs                        5.0M  8.0K  5.0M   1% /run/lock
 tmpfs                        1.6G   92K  1.6G   1% /run/user/1000
 ```
 
-**more**
-**cat** 
-**less**
-vypíše obsah souboru
+**more** vypíše obsah souboru
+
+**cat** vypíše obsah souboru
+
+**less** vypíše obsah souboru
+
 
 ```text
 michal@debian:~/data/first_training.wiki$ more linux_base_commands.md 
