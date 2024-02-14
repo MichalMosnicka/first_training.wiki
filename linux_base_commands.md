@@ -2,7 +2,53 @@
 
 ## Souborový systém a adresářová struktura
 
+**df** 
+využití filesystemu
+
+```text
+michal@debian:~$ df
+Filesystem                  1K-blocks    Used Available Use% Mounted on
+udev                          8043092       0   8043092   0% /dev
+tmpfs                         1615532    1876   1613656   1% /run
+/dev/mapper/debian--vg-root  23852880 5907844  16708044  27% /
+tmpfs                         8077644       0   8077644   0% /dev/shm
+tmpfs                            5120       8      5112   1% /run/lock
+/dev/nvme0n1p2                 466026  122569    318472  28% /boot
+/dev/mapper/debian--vg-tmp    1880592     156   1766568   1% /tmp
+/dev/mapper/debian--vg-var    9509056  417716   8586716   5% /var
+/dev/mapper/debian--vg-home 346822664 8351428 320780408   3% /home
+/dev/nvme0n1p1                 523248    5972    517276   2% /boot/efi
+tmpfs                         1615528      92   1615436   1% /run/user/1000
+```
+**df -h**
+přepíše využití filesystemu na čitelnější jednotky
+
+```text
+michal@debian:~$ df -h
+Filesystem                   Size  Used Avail Use% Mounted on
+udev                         7.7G     0  7.7G   0% /dev
+tmpfs                        1.6G  1.9M  1.6G   1% /run
+/dev/mapper/debian--vg-root   23G  5.7G   16G  27% /
+tmpfs                        7.8G     0  7.8G   0% /dev/shm
+tmpfs                        5.0M  8.0K  5.0M   1% /run/lock
+/dev/nvme0n1p2               456M  120M  312M  28% /boot
+/dev/mapper/debian--vg-tmp   1.8G  156K  1.7G   1% /tmp
+/dev/mapper/debian--vg-var   9.1G  408M  8.2G   5% /var
+/dev/mapper/debian--vg-home  331G  8.0G  306G   3% /home
+/dev/nvme0n1p1               511M  5.9M  506M   2% /boot/efi
+tmpfs                        1.6G   92K  1.6G   1% /run/user/1000
+```
+
+
 ## Uživatelé a přístupová práva
+
+**id**
+informace o uživateli
+
+```text
+michal@debian:~$ id
+uid=1000(michal) gid=1000(michal) groups=1000(michal),24(cdrom),25(floppy),29(audio),30(dip),44(video),46(plugdev),100(users),106(netdev),112(bluetooth),114(lpadmin),117(scanner)
+```
 
 **su**
 změna uživatele
@@ -22,6 +68,16 @@ Password:
 root@debian:~# 
 ```
 ## Procesy
+
+
+**pwd**
+Napíše kde se nacházím
+
+```text
+michal@debian:~/Desktop$ pwd
+/home/michal/Desktop
+michal@debian:~/Desktop$
+```
 
 
 **ps**
