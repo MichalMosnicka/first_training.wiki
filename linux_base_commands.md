@@ -18,6 +18,7 @@ SYNOPSIS
        man -w|-W [man options] page ...
 
 ```
+***
 
 ## Souborový systém a adresářová struktura
 
@@ -124,6 +125,8 @@ tmpfs                        1.6G   92K  1.6G   1% /run/user/1000
 michal@debian:~/data/first_training.wiki$ more linux_base_commands.md 
 ```
 
+***
+
 ## Uživatelé a přístupová práva
 
 * **id**
@@ -151,6 +154,9 @@ michal@debian:~$ su -l
 Password: 
 root@debian:~# 
 ```
+
+***
+
 ## Procesy
 
 
@@ -197,7 +203,7 @@ root          31       2  0 15:21 ?        00:00:00 [ksoftirqd/3]
 
 ```
 
-
+***
 
 ## Networking
 
@@ -241,6 +247,8 @@ Last login: Wed Feb 14 02:56:41 2024
 
 ```
 
+***
+
 ## Instalace a správa balíků
 
 * **apt install název balíčku**
@@ -260,6 +268,8 @@ Last login: Wed Feb 14 02:56:41 2024
 
 * **apt list --upgradeable**
 -vytvoří seznam možně vylepšitelných balíčků 
+
+***
 
 ## Verzovací system git
 
