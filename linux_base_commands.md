@@ -1,7 +1,7 @@
 # Základní linuxové příkazy
 
 * **man**
-manuálové stránky 
+-manuálové stránky 
 
 ```text
 michal@debian:~$ man man
@@ -22,7 +22,7 @@ SYNOPSIS
 ## Souborový systém a adresářová struktura
 
 * **grep**
-vyhledává vzory v jednotlivých složkách 
+-vyhledává vzory v jednotlivých složkách 
 
 ```text
 michal@debian:~$ ps -ef|grep michal//
@@ -30,7 +30,7 @@ michal      4966    2949  0 09:28 pts/0    00:00:00 grep michal//
 ```
 
 * **cd**
-slouží k pohybu v a adresářích
+-slouží k pohybu v a adresářích
 
 ```text
 michal@debian:~$ cd data/first_training.wiki/
@@ -38,7 +38,7 @@ michal@debian:~/data/first_training.wiki$
 ```
 
 * **pwd**
-Napíše v jakém adresáři se nacházím
+-Napíše v jakém adresáři se nacházím
 
 ```text
 michal@debian:~/Desktop$ pwd
