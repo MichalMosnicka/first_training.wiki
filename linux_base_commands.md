@@ -21,6 +21,44 @@ SYNOPSIS
 
 ## Souborový systém a adresářová struktura
 
+**cd**
+slouží k pohybu v a adresářích
+
+```text
+michal@debian:~$ cd data/first_training.wiki/
+michal@debian:~/data/first_training.wiki$ 
+```
+
+**ls**
+vypíše obsah adresáře
+
+```text
+michal@debian:~$ ls
+data  Desktop  Documents  Downloads  Music  Pictures  Public  Templates  test1  test2  test.sh  Videos
+
+```
+
+**ls -l**
+vypíše obsah adresáře a použije formát dlouhého výpisu
+
+```text
+michal@debian:~$ ls -l
+total 48
+drwxr-xr-x 4 michal michal 4096 Feb 13 15:31 data
+drwxr-xr-x 2 michal michal 4096 Feb 12 10:15 Desktop
+drwxr-xr-x 2 michal michal 4096 Feb 13 16:07 Documents
+drwxr-xr-x 2 michal michal 4096 Feb 12 18:11 Downloads
+drwxr-xr-x 2 michal michal 4096 Feb 12 10:15 Music
+drwxr-xr-x 2 michal michal 4096 Feb 12 10:15 Pictures
+drwxr-xr-x 2 michal michal 4096 Feb 12 10:15 Public
+drwxr-xr-x 2 michal michal 4096 Feb 12 10:15 Templates
+drwxr-xr-x 4 michal michal 4096 Feb 13 13:14 test1
+drwxr-xr-x 2 michal michal 4096 Feb 13 13:13 test2
+-rwxr--r-- 1 michal michal   32 Feb 13 13:30 test.sh
+drwxr-xr-x 2 michal michal 4096 Feb 12 10:15 Videos
+
+```
+
 **df** 
 využití filesystemu
 
@@ -58,9 +96,9 @@ tmpfs                        5.0M  8.0K  5.0M   1% /run/lock
 tmpfs                        1.6G   92K  1.6G   1% /run/user/1000
 ```
 
--**more**
--**cat** 
--**less**
+**more**
+**cat** 
+**less**
 vypíše obsah souboru
 
 ```text
