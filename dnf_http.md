@@ -42,7 +42,7 @@
  -vypiš seznam všeho přidaného nebo povoleného ve všech zónách
  
  * **cd /var/www/html**
- - presun do adresáře html
+ -přesun do adresáře html
  
  * **ls**
  -list
