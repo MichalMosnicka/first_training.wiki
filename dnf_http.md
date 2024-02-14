@@ -6,39 +6,49 @@
  
  
  * **dnf search http**
- vyhledej balíky obsahující http
+ -vyhledej balíky obsahující http
  
  * **dnf install httpd**
- nainstaluj balík httpd
+ -nainstaluj balík httpd
  
  * **systemctl status httpd**
- zjisti aktuální stav systému
+ -zjisti aktuální stav systému
  
  * **systemctl start httpd**
- zapni systém
+ -zapni systém
  
  * **systemctl status httpd**
- zjisti aktuální stav systému
+ -zjisti aktuální stav systému
  
  * **firewall-cmd --state**
+ -zjisti zda je firewall aktivní
  
  * **firewall-cmd --list-all**
+ -vypiš seznam všeho přidaného nebo povoleného ve všech zónách
  
  * **firewall-cmd --add-service http --permanent**
+ -Přidejte nový port http do trvalé služby
  
  * **firewall-cmd --add-service https --permanent**
+ -Přidejte nový port https do trvalé služby
  
  * **firewall-cmd --add-service http**
+ -Přidejte nový port http 
  
  * **firewall-cmd --add-service https**
+ -Přidejte nový port https
  
  * **firewall-cmd --list-all**
+ -vypiš seznam všeho přidaného nebo povoleného ve všech zónách
  
  * **cd /var/www/html**
+ - presun do adresáře html
  
  * **ls**
+ -list
  
  * **nano index.html**
+ -vytvoř a zedituj index.html
  
 
  
