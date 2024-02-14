@@ -1,38 +1,47 @@
- dnf search http///vyhledej balíčky obsahující hhtp
+ #DNF,FIREWALL,HTML
  
- 24  dnf install httpd///nainstaluj balíček httpd
  
-   25  ps -ef|grep http
-   
-   28  systemctl status httpd
-   
-   29  systemctl start httpd
-   
-   30  systemctl status httpd
-   
-   35  firewall-cmd --state
-   
-   36  firewall-cmd --list-all
-   
-   38  firewall-cmd --add-service http
-   
-   39  firewall-cmd --list-all
-   
-   40  firewall-cmd --add-service http --pernament
-   
-   41  firewall-cmd --add-service http --permanent
-   
-   42  firewall-cmd --add-service https --permanent
-   
-   43  firewall-cmd --add-service https
-   
-   44  firewall-cmd --list-all
-   
-   45  cd /var/www/html
-   
-   46  ls
-   
-   47  touch index.html
-   
-   48  nano index.html 
+ **dnf je nástroj pro správu balíků**
+ 
+ 
+ 
+ **dnf search http**
+ vyhledej balíky obsahující http
+ 
+ **dnf install httpd**
+ nainstaluj balík httpd
+ 
+ **systemctl status httpd**
+ zjisti aktuální stav systému
+ 
+ **systemctl start httpd**
+ zapni systém
+ 
+ **systemctl status httpd**
+ zjisti aktuální stav systému
+ 
+ **firewall-cmd --state**
+ 
+ **firewall-cmd --list-all**
+ 
+ **firewall-cmd --add-service http --permanent**
+ 
+ **firewall-cmd --add-service https --permanent**
+ 
+ **firewall-cmd --add-service http**
+ 
+ **firewall-cmd --add-service https**
+ 
+ **firewall-cmd --list-all**
+ 
+ **cd /var/www/html**
+ 
+ **ls**
+ 
+ **nano index.html**
+ 
+
+ 
+ 
+ 
 
