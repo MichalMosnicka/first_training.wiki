@@ -45,8 +45,8 @@
   * **df -lh**
  -využití lokálního filesystemu v čitelných jednotkách
  
- * **lvextend =L +2G -r /dev/mapper/rl-root
- -
+ * **lvextend =L +2G -r /dev/mapper/rl-root**
+ -rosšiř logický disk o 2G
  
  * **df -lh**
   -využití lokálního filesystemu v čitelných jednotkách
