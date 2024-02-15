@@ -10,21 +10,13 @@
  Logical Volumes  
  logické disky  
  
- 
- 
- 
- 
- 
- 
+ ***
  
  * **pvs**
  -ukaž fyzické disky
  
  * **fdisk -l /dev/vda**
- -
- 
- * **fdisk -l /dev/vdb**
- -
+ -vypiš partitiošny v adresáři vda
  
  * **vgs**
  -ukaž svazky disků
@@ -33,10 +25,10 @@
  -ukaž logické disky
  
  * **df -lh**
- -
+ -využití lokálního filesystemu v čitelných jednotkách
  
  * **pvcreate /dev/vdb**
- -
+ -vytvoř fyzický disk v adresáři vdb
  
   * **pvs**
  -ukaž fyzické disky
@@ -51,11 +43,11 @@
  -ukaž svazky disků
  
   * **df -lh**
- -
+ -využití lokálního filesystemu v čitelných jednotkách
  
  * **lvextend =L +2G -r /dev/mapper/rl-root
  -
  
  * **df -lh**
- -
+  -využití lokálního filesystemu v čitelných jednotkách
  
