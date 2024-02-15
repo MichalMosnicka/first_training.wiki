@@ -47,7 +47,7 @@ SELinux status:                 disabled
  
  
  **hostnamectl**
-  -ukaž statické jméno uživatele
+  -ukaž název serveru
   
   ```text
   
@@ -56,10 +56,10 @@ SELinux status:                 disabled
   ```
   
   **hostnamectl set-hostname vm1.localdomain**
-  -změň statické jméno na vm1.localdomain
+  -změň název serveru na vm1.localdomain
   
   **hostnamectl** 
-  -ukaž statické jméno uživatele
+  -ukaž název serveru 
   
   ```text
   
