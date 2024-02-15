@@ -1,3 +1,5 @@
+ # SElinux
+ 
  
  **sestatus**
  -stav SElinuxu
@@ -18,7 +20,7 @@ SELinux status:                 enable
 #     enforcing - SELinux security policy is enforced.
 #     permissive - SELinux prints warnings instead of enforcing.
 #     disabled - No SELinux policy is loaded.
-SELINUX=**enable>disabled**
+SELINUX=disabled
 # SELINUXTYPE= can take one of these three values:
 #     targeted - Targeted processes are protected,
 #     minimum - Modification of targeted policy. Only selected processes are protected. 
@@ -39,16 +41,9 @@ SELinux status:                 disabled
  
  ```
  
+ ***
  
- 
- 
- 
- 
- 
- 
- 
- 
- 
+ # hostnamectl
  
  
  **hostnamectl**
@@ -74,6 +69,7 @@ SELinux status:                 disabled
   
   ***
   
+  # nmcli
     
   **nmcli**
   -nástroj pro ovládání NetworkManageru
