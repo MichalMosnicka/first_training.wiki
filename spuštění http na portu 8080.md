@@ -55,9 +55,6 @@ Listen 8080
 
 * **systemctl status httpd.conf**
 -zjisti aktuální stav službyt
-
- * **cd /**
- -přesun do kořenového adresáře
  
 * **firewall-cmd --add-port=8080/tcp**
 -přidej na rirewall port 8080
