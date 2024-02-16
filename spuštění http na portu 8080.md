@@ -1,4 +1,4 @@
-**find /etc|grep httpd.conf**
+* **find /etc|grep httpd.conf**
 -vyhledej v adresáři etc httpd.conf
 
 ```text
@@ -25,10 +25,10 @@
 /etc/httpd/conf/magic
 ```
 
-**cd /etc/httpd/conf**
+* **cd /etc/httpd/conf**
 -přesun do adresáře conf
 
-**ls**
+ * **ls**
 -list
 
 ```text
@@ -36,7 +36,7 @@
 httpd.conf  magic
 ```
 
-**nano httpd.conf**
+* **nano httpd.conf**
 -uprav httpd.conf
 
 ```text
@@ -53,19 +53,19 @@ Listen 8080
 ```
 
 
-**systemctl status httpd.conf**
+* **systemctl status httpd.conf**
 -zjisti aktuální stav službyt
 
- **cd /**
+ * **cd /**
  -přesun do kořenového adresáře
  
-**firewall-cmd --add-port=8080/tcp**
+* **firewall-cmd --add-port=8080/tcp**
 -přidej na rirewall port 8080
 
-**firewall-cmd --add-port=8080/tcp --permanent** 
+* **firewall-cmd --add-port=8080/tcp --permanent** 
 -přidej na rirewall port 8080 permanentně
 
-**firewall-cmd --list-all**
+* **firewall-cmd --list-all**
 -vypiš seznam všeho přidaného nebo povoleného ve všech zónách
 
 ```text

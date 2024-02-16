@@ -19,6 +19,48 @@ SYNOPSIS
 
 ```
 ***
+## pohyb v adresářích
+
+* **cd**
+-příkaz slouží pro pohyb v adresářích
+
+* **cd**
+-přesun do domovského adresáře
+
+```text
+michal@debian:/$ cd
+michal@debian:~$ pwd
+/home/michal
+```
+* **cd /home/michal/**
+-přesun do domovského adresáře za pomoci zápisu celé cesty
+
+```text
+michal@debian:/$ cd /home/michal/
+michal@debian:~$ pwd
+/home/michal
+```
+
+* **cd /**
+-přesun do kořenového adresáře 
+
+```text
+michal@debian:~$ cd /
+michal@debian:/$ pwd
+/
+```
+
+* **cd**
+-přesun do adresáře ssh za pomoci zápisu celé cesty
+
+```text
+michal@debian:/$ cd /etc/ssh
+michal@debian:/etc/ssh$ pwd
+/etc/ssh
+```
+
+
+***
 
 ## Souborový systém a adresářová struktura
 
