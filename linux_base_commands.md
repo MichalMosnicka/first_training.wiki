@@ -218,7 +218,7 @@ root@debian:~#
 ```
 
 * **chmod 700 data.txt**
--pouze vlastník může: zapisovat, číst, spustit
+-uprav soubor tak aby pouze vlastník mohl: zapisovat, číst, spustit
 
 ```text
 -rwx------ 1 root       root         32 Feb 19 18:27 data.txt
