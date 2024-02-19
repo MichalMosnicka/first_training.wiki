@@ -21,12 +21,15 @@
  -vypni službu httpd
 
 
-* **systemctl enable**
--automaticky se služba zapne po rebootu
+* **systemctl enable httpd**
+-automaticky se služba httpd zapne po rebootu
 
 
-* **systemctl disable**
--služba se přestane zapínat automaticky
+* **systemctl disable httpd**
+-služba httpd se přestane zapínat automaticky
+
+* **systemctl is-enabled httpd**
+-zjistí zda se služba spouští automaticky
 
 
 ***
