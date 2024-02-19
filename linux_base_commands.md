@@ -126,8 +126,14 @@ total 17G
 -OPRÁVNĚNÍ--UŽIVATEL--SKUPINA UŽIVATELŮ-VELIKOST-DATUM ZALOŽENÍ-NÁZEV
 ```
 
+* **chown root:root /tmp/data.txt** 
+-zmení vlastníka a skupinu vlastníků na root
 
-
+```text
+root@debian:/tmp# ls -l
+total 56
+-rw-r--r-- 1 root       root          5 Feb 19 18:08 data.txt
+```
 
 * **df** 
 -využití filesystemu
@@ -177,6 +183,10 @@ tmpfs                        1.6G   92K  1.6G   1% /run/user/1000
 michal@debian:~/data/first_training.wiki$ more linux_base_commands.md 
 ```
 
+* **touch**
+-vytvoří nový prázdný soubor
+
+
 ***
 
 ## Uživatelé a přístupová práva
@@ -206,6 +216,14 @@ michal@debian:~$ su -l
 Password: 
 root@debian:~# 
 ```
+
+* **chmod 700 data.txt**
+-pouze vlastník může: zapisovat, číst, spustit
+
+```text
+-rwx------ 1 root       root         32 Feb 19 18:27 data.txt
+```
+
 
 ***
 
@@ -285,6 +303,8 @@ git push - provede přenesení aktuálního lokálního repository na vzdálený
 ```
 * **git status** 
 -zobrazí status aktuálního stavu
+
+
 ```text
 michal@debian:~/data/first_training.wiki$ git status
 On branch master
@@ -304,5 +324,19 @@ no changes added to commit (use "git add" and/or "git commit -a")
 * **git rm** 
 -odebrání soubory z repository
 
+## Scripty
 
+* **nano data.txt**
+
+```text
+#!/bin/bash
+
+echo "hello world"
+```
+```text
+#!/bin/bash -- nám říká v jakém programovacím jazyce se má script číst
+
+
+echo "hello world" -- napiš hello world
+```
 
