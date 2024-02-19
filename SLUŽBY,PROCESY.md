@@ -2,12 +2,14 @@
 
 * **Služby se spravují pomocí commandu systemctl**  
 * **Mezi služby patří:**  
-* **sshd**  
-* **zabbix-agent**  
-* **httpd**  
-* **firewalld**  
+**sshd**  
+**zabbix-agent**  
+**httpd**  
+**firewalld**  
 * **služby zaobstarávají správné spuštění procesu**  
+* **Služby se spravují pomocí commandu systemctl**  
 
+***
 
 * **systemctl status httpd**
  -zjisti aktuální stav služby httpd
