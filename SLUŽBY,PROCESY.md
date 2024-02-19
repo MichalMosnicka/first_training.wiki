@@ -44,13 +44,13 @@
 ***
 
 * **ss**
--používá se k výpisu statistik soketu. Umožňuje zobrazovat informace podobné netstatu
+-používá se k výpisu otevřených portů (socketů). Umožňuje zobrazovat informace podobné netstatu
 
 * **ss -a**
--vypíše všechny názvy 
+-vypíše všechny otevřené porty
 
 * **ss -n**
--ukáže všechny hodnoty v čitelných jednotkách
+-vypíše všechny otevřené porty v číselné formě
 
 
 
