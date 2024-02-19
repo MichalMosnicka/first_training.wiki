@@ -110,6 +110,24 @@ drwxr-xr-x 2 michal michal 4096 Feb 13 13:13 test2
 drwxr-xr-x 2 michal michal 4096 Feb 12 10:15 Videos
 
 ```
+* **ls -lh**
+--vypíše obsah adresáře v čitelných jednotkách a použije formát dlouhého výpisu
+
+```text
+michal@debian:/home/kvm$ ls -lh
+total 17G
+-rw-r--r-- 1 libvirt-qemu libvirt-qemu 2.4G Feb 12 18:04 Rocky-8.9-x86_64-minimal.iso
+-rw------- 1 libvirt-qemu libvirt-qemu  41G Feb 19 16:31 vm1disk1.qcow2
+-rw------- 1 libvirt-qemu libvirt-qemu  21G Feb 19 16:31 vm1disk2.qcow2
+-rw------- 1 root         root          41G Feb 19 13:08 vm2disk1.qcow2
+-rw------- 1 root         root          41G Feb 19 13:08 vm3disk1.qcow2
+-rw------- 1 root         root          21G Feb 19 13:08 vm4disk1.qcow2
+-rw------- 1 libvirt-qemu libvirt-qemu  41G Feb 19 16:31 vm5disk1.qcow2
+-OPRÁVNĚNÍ--UŽIVATEL--SKUPINA UŽIVATELŮ-VELIKOST-DATUM ZALOŽENÍ-NÁZEV
+```
+
+
+
 
 * **df** 
 -využití filesystemu
