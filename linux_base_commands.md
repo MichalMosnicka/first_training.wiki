@@ -224,6 +224,18 @@ root@debian:~#
 -rwx------ 1 root       root         32 Feb 19 18:27 data.txt
 ```
 
+* **groupadd -g 10000 podpora**
+-přidej a vytvoř novou skupinu s názvem podpora
+
+* **useradd -g podpora Roman**
+-vytvoř uživatele Roman a přidej ho do skupiny podpora
+
+* **usermod -a -G podpora michal**
+-přidej uživatele michal do skupiny podpora
+
+```text
+přepínač -a zařídí aby se mi pouze přidala skupina a nesmazali se ostatní
+```
 
 ***
 
