@@ -41,6 +41,24 @@ SELinux status:                 disabled
  
  ```
  
+* **setenforce 0**
+ -dočasné vypnutí SElinuxu
+ 
+```text
+[root@vm4 ~]# setenforce 0 
+[root@vm4 ~]# getenforce 
+Permissive
+```
+
+* **setenforce 1**
+ -dočasné zapnutí SElinuxu
+ 
+```text
+[root@vm4 ~]# setenforce 1
+[root@vm4 ~]# getenforce 
+Enforcing
+```
+ 
  ***
  
  # hostnamectl

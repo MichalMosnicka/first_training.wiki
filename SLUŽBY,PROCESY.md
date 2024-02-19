@@ -7,6 +7,26 @@
 * **httpd**  
 * **firewalld**  
 * **služby zaobstarávají správné spuštění procesu**  
+
+
+* **systemctl status httpd**
+ -zjisti aktuální stav služby httpd
+ 
+ * **systemctl start httpd**
+ -zapni službu httpd
+ 
+ * **systemctl stop httpd**
+ -vypni službu httpd
+
+
+* **systemctl enable**
+-automaticky se služba zapne po rebootu
+
+
+* **systemctl disable**
+-služba se přestane zapínat automaticky
+
+
 ***
 ## PROCESY 
 
