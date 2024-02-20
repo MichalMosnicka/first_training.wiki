@@ -236,7 +236,10 @@ root@debian:~#
 ```text
 přepínač -a zařídí aby se mi pouze přidala skupina a nesmazali se ostatní
 ```
-
+```text
+uid=1003(honza) gid=100(users) groups=100(users),1050(honzove)
+USER.ID--------PRIMÁRNÍ.SKUPINA----SUPPLEMENTARY.SKUPINY------
+```
 ***
 
 
@@ -346,7 +349,7 @@ no changes added to commit (use "git add" and/or "git commit -a")
 echo "hello world"
 ```
 ```text
-#!/bin/bash -- nám říká v jakém programovacím jazyce se má script číst
+#!/bin/bash -- nám říká v jakém programovacím jazyce se má script interpretova(spustit)
 
 
 echo "hello world" -- napiš hello world
