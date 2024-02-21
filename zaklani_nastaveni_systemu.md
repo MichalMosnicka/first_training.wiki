@@ -1,70 +1,10 @@
- # SElinux
- 
- 
-* **sestatus**
- -stav SElinuxu
- 
- ```text
- 
- [root@vm1 ~]# sestatus
-SELinux status:                 enable
- ```
+# Základní nastavení linuxového serverového systmému po instalaci
 
- 
-* **nano /etc/sysconfig/selinux**
--vypnutí funkce SElinux
-
-```text
-# This file controls the state of SELinux on the system.
-# SELINUX= can take one of these three values:
-#     enforcing - SELinux security policy is enforced.
-#     permissive - SELinux prints warnings instead of enforcing.
-#     disabled - No SELinux policy is loaded.
-SELINUX=disabled
-# SELINUXTYPE= can take one of these three values:
-#     targeted - Targeted processes are protected,
-#     minimum - Modification of targeted policy. Only selected processes are protected. 
-#     mls - Multi Level Security protection.
-SELINUXTYPE=targeted
-```
-
-* **reboot**
--restart
-
- * **sestatus**
- -stav SElinuxu
- 
- ```text
- 
- [root@vm1 ~]# sestatus
-SELinux status:                 disabled
- 
- ```
- 
-* **setenforce 0**
- -dočasné vypnutí SElinuxu
- 
-```text
-[root@vm4 ~]# setenforce 0 
-[root@vm4 ~]# getenforce 
-Permissive
-```
-
-* **setenforce 1**
- -dočasné zapnutí SElinuxu
- 
-```text
-[root@vm4 ~]# setenforce 1
-[root@vm4 ~]# getenforce 
-Enforcing
-```
- 
- ***
- 
- # hostnamectl
+## Nastavení názvu serveru 
+### hostnamectl
  
  
- * **hostnamectl**
+* **hostnamectl**
   -ukaž název serveru
   
   ```text
@@ -84,10 +24,18 @@ Enforcing
   Static hostname: vm1.localdomain
   
   ```
-  
+ 
+### nastavení -/etc/hosts
+```text
+obsah souboru /etc/hosts
+```
+
+ 
   ***
-  
-  # nmcli
+
+
+## Nastavení sítě - statická IP addressa
+### nmcli
     
   * **nmcli**
   -nástroj pro ovládání NetworkManageru
@@ -109,9 +57,15 @@ Enforcing
   
  * **nmcli con show enp1s0**
   -zobraz podrobnosti připojení uživatele enp1s0
-  
-  reboot
-  -restart
+
+
+## Nastavení časového pásma a časové synchronizece
+
+### timedatectl
+
+## chronyd
+
+## chronyc  
 
 
 

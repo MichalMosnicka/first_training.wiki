@@ -1,28 +1,16 @@
- # DNF,
- 
- 
- * **dnf je nástroj pro správu balíků**
- 
- 
- 
- * **dnf search http**
- -vyhledej balíky obsahující http
- 
- * **dnf install httpd**
- -nainstaluj balík httpd
- 
- * **systemctl status httpd**
- -zjisti aktuální stav služby
- 
- * **systemctl start httpd**
- -zapni služby
- 
- * **systemctl status httpd**
- -zjisti aktuální stav službyt
- 
- ***
- 
- # FIREWALL
+ ### FIREWALL
+
+### firewalld
+Služba firewalld reprezentuje firewall na RedHat systémech. 
+
+systemctl status firewalld
+```text
+zde vypis statusu
+```
+
+
+### firewall-cmd
+CLI utilita pro nastavováni pravidel. Pravidla se nastavují ve dvou režimech - do běžícího firewallu a do donfiguračního souboru (option --pemanent)
  
  * **firewall-cmd --state**
  -zjisti zda je firewall aktivní
@@ -51,20 +39,3 @@
 <img src="images/ZONY.png" width="400">
  
  
- 
- ***
- 
- * **cd /var/www/html**
- -přesun do adresáře html
- 
- * **ls**
- -list
- 
- * **nano index.html**
- -vytvoř a zedituj index.html
- 
-
- 
- 
- 
-
