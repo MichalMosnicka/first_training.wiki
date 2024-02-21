@@ -13,7 +13,7 @@
  ***
  
  ![Grafické znázornění LVM](images/LVM.png)
- <img src="LVM.png" width="50" height="100">
+ <img src="images/LVM.png" width="50" height="100">
  
  ***
  
