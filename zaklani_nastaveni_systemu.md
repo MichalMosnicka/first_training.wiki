@@ -94,9 +94,35 @@ k časové sinchronizaci na systemu slouží služba chrony
 ### chronyc  
 -rozhraní příkazového řádku pro démona chrony
 
+* **chronyc sources**
+-Tento příkaz zobrazí informace o aktuálních zdrojích času, ke kterým chronyd přistupuje.
+```text
+[root@vm1 etc]# chronyc sources
+MS Name/IP address         Stratum Poll Reach LastRx Last sample               
+===============================================================================
+^* tik.cesnet.cz                 1   6   377    20  +3431us[+3678us] +/-   16ms
+^+ tak.cesnet.cz                 1   6   377    18  -2249us[-2249us] +/-   16ms 
+```
 
 ### chronyd
 -chrony deamon
+ 
+```text
+[root@vm1 etc]# systemctl status chronyd
+● chronyd.service - NTP client/server
+   Loaded: loaded (/usr/lib/systemd/system/chronyd.service; enabled; vendor preset: enabled)
+   Active: active (running) since Wed 2024-02-21 15:22:44 CET; 27min ago
+     Docs: man:chronyd(8)
+           man:chrony.conf(5)
+  Process: 5172 ExecStopPost=/usr/libexec/chrony-helper remove-daemon-state (code=exited, status=0/SUCCESS)
+  Process: 5183 ExecStartPost=/usr/libexec/chrony-helper update-daemon (code=exited, status=0/SUCCESS)
+  Process: 5176 ExecStart=/usr/sbin/chronyd $OPTIONS (code=exited, status=0/SUCCESS)
+ Main PID: 5181 (chronyd)
+    Tasks: 1 (limit: 11057)
+   Memory: 888.0K
+   CGroup: /system.slice/chronyd.service
+           └─5181 /usr/sbin/chronyd
 
+```
 
 
