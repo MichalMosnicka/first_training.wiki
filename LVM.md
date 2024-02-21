@@ -13,7 +13,7 @@
  ***
  
  
- <img src="images/LVM.png" width=">300">
+ <img src="images/LVM.png" width=">250">
  
  ***
  
