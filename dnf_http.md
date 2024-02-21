@@ -49,7 +49,7 @@
  
  
  
- <img src="images/ZONY.png">
+ <img src="images/LVM.png">
  
  
  
