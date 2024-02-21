@@ -240,6 +240,20 @@ přepínač -a zařídí aby se mi pouze přidala skupina a nesmazali se ostatn�
 uid=1003(honza) gid=100(users) groups=100(users),1050(honzove)
 USER.ID--------PRIMÁRNÍ.SKUPINA----SUPPLEMENTARY.SKUPINY------
 ```
+
+* **firewall-cmd --new-zone=nas_black_list2 --permanent**
+-vytvoř novou zónu nas_black_list
+
+* **irewall-cmd --zone=nas_black_list2 --add-source=192.168.122.104  --permanent**
+-vytvoř nový zdroj 192.168.122.104
+
+* **firewall-cmd --set-target=DROP --zone=nas_black_list2 --permanent**
+-nastav cíl 
+
+
+
+
+
 ***
 
 

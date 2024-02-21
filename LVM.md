@@ -12,6 +12,10 @@
  
  ***
  
+ ![Grafické znázornění LVM](images/LVM.png)
+ 
+ ***
+ 
  * **pvs**
  -ukaž fyzické disky
  
