@@ -48,7 +48,7 @@
  ***
  
  
- ![DJBkj](images/ZONY.png)
+<img src="images/ZONY.png" width="200">
  
  
  
