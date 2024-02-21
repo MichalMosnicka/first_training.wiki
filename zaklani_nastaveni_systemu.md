@@ -13,10 +13,10 @@
   
   ```
   
-  * **hostnamectl set-hostname vm1.localdomain**
+* **hostnamectl set-hostname vm1.localdomain**
   -změň název serveru na vm1.localdomain
-  
-  * **hostnamectl** 
+
+* **hostnamectl** 
   -ukaž název serveru 
   
   ```text
