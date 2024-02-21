@@ -25,13 +25,7 @@
   
   ```
  
-### nastavení -/etc/hosts
-```text
-obsah souboru /etc/hosts
-```
-
- 
-  ***
+***
 
 
 ## Nastavení sítě - statická IP addressa
@@ -58,14 +52,51 @@ obsah souboru /etc/hosts
  * **nmcli con show enp1s0**
   -zobraz podrobnosti připojení uživatele enp1s0
 
+***
+
+### nastavení -/etc/hosts
+```text
+obsah souboru /etc/hosts
+```
+
+* **nano hosts**
+-lokální resolver který slouží k překladu doménových jmen na ip adresy
+
+
+```text
+127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4
+::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
+192.168.122.101 vm1.localdomain vm1
+192.168.122.102 vm2.localdomain vm2
+
+```
+
+ 
+  ***
+
 
 ## Nastavení časového pásma a časové synchronizece
+-k nastavení časového pásma slouží timedatectl
 
 ### timedatectl
 
-## chronyd
+* **timedatectl set-timezone Europe/Prague**
+-nastaví časové pásmo na prahu
 
-## chronyc  
+***
+
+
+
+
+
+k časové sinchronizaci na systemu slouží služba chrony 
+
+### chronyc  
+-rozhraní příkazového řádku pro démona chrony
+
+
+### chronyd
+-chrony deamon
 
 
 
