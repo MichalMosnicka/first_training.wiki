@@ -47,7 +47,7 @@
  
  ***
  
-  <img src="images/ZÓNY.png" width="200">
+  <img src="images/ ZÓNY.png" width="200">
  
  ***
  
