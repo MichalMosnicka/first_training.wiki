@@ -1,4 +1,4 @@
- # DNF,FIREWALL,HTML
+ # DNF,
  
  
  * **dnf je nástroj pro správu balíků**
@@ -20,6 +20,10 @@
  * **systemctl status httpd**
  -zjisti aktuální stav službyt
  
+ ***
+ 
+ # FIREWALL
+ 
  * **firewall-cmd --state**
  -zjisti zda je firewall aktivní
  
@@ -40,6 +44,12 @@
  
  * **firewall-cmd --list-all**
  -vypiš seznam všeho přidaného nebo povoleného ve všech zónách
+ 
+ ***
+ 
+  <img src="images/ZÓNY.png" width="200">
+ 
+ ***
  
  * **cd /var/www/html**
  -přesun do adresáře html
