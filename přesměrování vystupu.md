@@ -1,9 +1,10 @@
 ## přesměrování výstupu do složky a
  
  * **ps -ef > /tmp/a**
- -
+-vypíše veškeré procesy které proběhly od bootu do složky a
  
  * **cat /tmp/a**
+ -vypíše obsah složky a
  
 ```text
 [root@vm5 ~]# ps -ef > /tmp/a
@@ -25,8 +26,9 @@ root          15       2  0 06:32 ?        00:00:00 [migration/0]
 ```
  
  * **ls -la / >> /tmp/a**
- 
+ -vypíše veškeré soubory včetně ukrytých do složky a
  * **cat /tmp/a**
+ -vypíše obsah složky a
 
 ```text
 [root@vm5 ~]# ls -la / >> /tmp/a
