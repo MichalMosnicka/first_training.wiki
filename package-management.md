@@ -36,6 +36,7 @@ httpd-2.4.37-62.module+el8.9.0+1436+2b7d5021.x86_64
  * **dnf install httpd**
  -nainstaluj balík httpd
  
+***
  
 ## Debian 
 Debian pro instlalaci aplikací používá apt
