@@ -5,7 +5,7 @@
  -nainstaluj balík httpd
 
 
-### Start httpd slu6 
+### Start httpd služby
  * **systemctl status httpd**
  -zjisti aktuální stav služby
  
@@ -15,28 +15,7 @@
  * **systemctl status httpd**
  -zjisti aktuální stav službyt
  
-### Nastaven9 firewallu
- 
- * **firewall-cmd --state**
- -zjisti zda je firewall aktivní
- 
- 
- * **firewall-cmd --add-service http --permanent**
- -Přidejte nový port http do trvalé služby
- 
- * **firewall-cmd --add-service https --permanent**
- -Přidejte nový port https do trvalé služby
- 
- * **firewall-cmd --add-service http**
- -Přidejte nový port http 
- 
- * **firewall-cmd --add-service https**
- -Přidejte nový port https
- 
- * **firewall-cmd --list-all**
- -vypiš seznam všeho přidaného nebo povoleného ve všech zónách
- 
-### Statick8 str8nka index.html
+### Statická stránka index.html
  
  * **cd /var/www/html**
  -přesun do adresáře html
@@ -49,8 +28,9 @@
  
 
  
-## Cvičení - spuštění httpd serveru na portu 81
-Pozor na toto cvičení je potřeba mít vypnutý selinux
+## Cvičení - spuštění httpd serveru na portu 81   
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        
+**Pozor** na toto cvičení je potřeba mít vypnutý selinux
 
 * **find /etc|grep httpd.conf**
 -vyhledej v adresáři etc httpd.conf
