@@ -3,12 +3,6 @@
 ### firewalld
 Služba firewalld reprezentuje firewall na RedHat systémech. 
 
-systemctl status firewalld
-```text
-zde vypis statusu
-```
-
-
 ### firewall-cmd
 CLI utilita pro nastavováni pravidel. Pravidla se nastavují ve dvou režimech - do běžícího firewallu a do konfiguračního souboru (option --pemanent)
  
