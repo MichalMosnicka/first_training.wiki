@@ -28,7 +28,7 @@
  
 
  
-## Cvičení - spuštění httpd serveru na portu 81   
+## Cvičení - spuštění httpd serveru na portu 8080   
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         
 **Pozor** na toto cvičení je potřeba mít vypnutý selinux
 
