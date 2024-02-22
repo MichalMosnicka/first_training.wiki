@@ -241,19 +241,6 @@ uid=1003(honza) gid=100(users) groups=100(users),1050(honzove)
 USER.ID--------PRIMÁRNÍ.SKUPINA----SUPPLEMENTARY.SKUPINY------
 ```
 
-* **firewall-cmd --new-zone=nas_black_list2 --permanent**
--vytvoř novou zónu nas_black_list
-
-* **irewall-cmd --zone=nas_black_list2 --add-source=192.168.122.104  --permanent**
--vytvoř nový zdroj 192.168.122.104
-
-* **firewall-cmd --set-target=DROP --zone=nas_black_list2 --permanent**
--nastav cíl 
-
-
-
-
-
 ***
 
 
@@ -298,28 +285,6 @@ Last login: Wed Feb 14 02:56:41 2024
 [root@localhost ~]# 
 
 ```
-
-***
-
-## Instalace a správa balíků
-
-* **apt install název balíčku**
--nainstaluje daný balíček
-
-* **apt upgrade název balíčku**
--vylepší daný balíček
-
-* **apt remove název balíčku**
--odstraní daný balíček
-
-* **apt search název balíčku**
--vyhledá daný balíček
-
-* **apt list --installed**
--vytvoří seznam instalovaných balíčků
-
-* **apt list --upgradeable**
--vytvoří seznam možně vylepšitelných balíčků 
 
 ***
 

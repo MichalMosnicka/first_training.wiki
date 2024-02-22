@@ -1,4 +1,7 @@
+## přesměrování výstupu do složky a
+ 
  * **ps -ef > /tmp/a**
+ -
  
  * **cat /tmp/a**
  

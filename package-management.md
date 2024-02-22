@@ -1,5 +1,8 @@
 # Správa balíků
-RedHat pro instlalaci aplikací používám rpm balíky. S balíky se pracuje pomocí příkazu rpm
+
+## Red Hat
+
+RedHat pro instlalaci aplikací používá rpm balíky. S balíky se pracuje pomocí příkazu rpm
 nebo nastavby yum(dnf)
 
 ### rpm 
@@ -32,3 +35,26 @@ httpd-2.4.37-62.module+el8.9.0+1436+2b7d5021.x86_64
  
  * **dnf install httpd**
  -nainstaluj balík httpd
+ 
+ 
+## Debian 
+Debian pro instlalaci aplikací používá apt
+ 
+* **apt install název balíčku**
+-nainstaluje daný balíček
+
+* **apt upgrade název balíčku**
+-vylepší daný balíček
+
+* **apt remove název balíčku**
+-odstraní daný balíček
+
+* **apt search název balíčku**
+-vyhledá daný balíček
+
+* **apt list --installed**
+-vytvoří seznam instalovaných balíčků
+
+* **apt list --upgradeable**
+-vytvoří seznam možně vylepšitelných balíčků 
+
