@@ -10,7 +10,7 @@ zde vypis statusu
 
 
 ### firewall-cmd
-CLI utilita pro nastavováni pravidel. Pravidla se nastavují ve dvou režimech - do běžícího firewallu a do donfiguračního souboru (option --pemanent)
+CLI utilita pro nastavováni pravidel. Pravidla se nastavují ve dvou režimech - do běžícího firewallu a do konfiguračního souboru (option --pemanent)
  
  * **firewall-cmd --state**
  -zjisti zda je firewall aktivní
@@ -39,3 +39,4 @@ CLI utilita pro nastavováni pravidel. Pravidla se nastavují ve dvou režimech 
 <img src="images/ZONY.png" width="400">
  
  
+ ***
