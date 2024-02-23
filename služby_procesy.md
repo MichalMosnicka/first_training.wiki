@@ -36,10 +36,10 @@
 ## PROCESY 
 
 * **Proces je synonymem pro běžící program**  
-* **mezi procesy/programy patří:**
-* **ssh**
-* **http**
-* **firewall**
+* **mezi procesy/programy patří:**  
+-**ssh**  
+-**http**  
+-**firewall**  
 
 ***
 
