@@ -41,8 +41,6 @@
  * **vgs**
  -ukaž svazky disků
  
- * **vgextend rl /dev/vdb**
- -
  
  * **vgs**
  -ukaž svazky disků
