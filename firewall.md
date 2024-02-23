@@ -34,8 +34,7 @@ CLI utilita pro nastavováni pravidel. Pravidla se nastavují ve dvou režimech 
 
  ***
  
- 
-[<img src="images/ZONY.png" width="400">] (https://raw.githubusercontent.com/wiki/MichalMosnicka/first_training/images/ZONY.png)
+ [<img src="images/ZONY.png" width="400">](https://raw.githubusercontent.com/wiki/MichalMosnicka/first_training/images/ZONY.png)
  
  
  ***
