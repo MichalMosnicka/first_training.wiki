@@ -14,6 +14,9 @@ Obsahem praxe bylo:
 ### popis prostredi
 * virtualizace instalována na hostu s operačním systémem debian 12
 
+<img src="images/INFRASTRUKTURA.png" width="1200">
+
+
 Instace potřebných nástrojů
 ```text
 apt install qemu-system libvirt-clients libvirt-daemon-system
@@ -26,12 +29,12 @@ apt install virt-manager
 
 
 ### Dokumentace probraných celků
-zakladni_nastaveni_systemu
-sluybz procesz
-sprava baliku
-firewall
-linux base command
-http server
-http na portu 8080
-lvm
+zakladni_nastaveni_systemu[zde]()
+sluybz procesz[zde]()
+sprava baliku[zde]()
+firewall[zde]()
+linux base command[zde]()
+http server[zde]()
+http na portu 8080[zde]()
+lvm[zde]()
 
