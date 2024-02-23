@@ -6,19 +6,19 @@ Služba firewalld reprezentuje firewall na RedHat systémech.
 ### firewall-cmd
 CLI utilita pro nastavováni pravidel. Pravidla se nastavují ve dvou režimech - do běžícího firewallu a do konfiguračního souboru (option --pemanent)
  
- * **firewall-cmd --state**
+* **firewall-cmd --state**
  -zjisti zda je firewall aktivní
  
- * **firewall-cmd --list-all**
+* **firewall-cmd --list-all**
  -vypiš seznam všeho přidaného nebo povoleného ve všech zónách
  
- * **firewall-cmd --add-service https --permanent**
+* **firewall-cmd --add-service https --permanent**
  -Přidejte nový port https do trvalé služby
 
- * **firewall-cmd --add-service https**
+* **firewall-cmd --add-service https**
  -Přidejte nový port https
  
- * **firewall-cmd --new-zone=nas_black_list2 --permanent**
+* **firewall-cmd --new-zone=nas_black_list2 --permanent**
 -vytvoř novou zónu nas_black_list
 
 * **irewall-cmd --zone=nas_black_list2 --add-source=192.168.122.104  --permanent**
