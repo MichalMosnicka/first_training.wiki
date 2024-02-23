@@ -1,9 +1,9 @@
 ## Monitorovací služba zabbix
-***
+
 <img src="images/SCREEN.png" width="1200">
-***
+
 <img src="images/SCREEN2.png" width="1200">
-***
+
 
 ## ZABBIX-SERVER
 
