@@ -13,7 +13,7 @@
  ***
  
  
- <img src="images/LVM.png" width="250">
+ [<img src="images/LVM.png" width="350">](https://raw.githubusercontent.com/wiki/MichalMosnicka/first_training/images/LVM.png)
  
  ***
  
