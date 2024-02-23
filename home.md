@@ -14,7 +14,7 @@ Obsahem praxe bylo:
 ### popis prostredi
 * virtualizace instalována na hostu s operačním systémem debian 12
 
-<img src="images/INFRASTRUKTURA.png" width="1200">
+<img src="images/INFRASTRUKTURA.png" width="400">
 
 
 Instace potřebných nástrojů
