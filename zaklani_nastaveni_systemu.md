@@ -104,6 +104,45 @@ MS Name/IP address         Stratum Poll Reach LastRx Last sample
 ^+ tak.cesnet.cz                 1   6   377    18  -2249us[-2249us] +/-   16ms 
 ```
 
+* **chronyc sources -v**
+-Tento příkaz zobrazí informace o aktuálních zdrojích času i s legendou, ke kterým chronyd přistupuje.
+
+```text
+[root@vm3 etc]# chronyc sources
+MS Name/IP address         Stratum Poll Reach LastRx Last sample               
+===============================================================================
+^+ ns2.slunecny.net              5   6   377    14  +1797us[+2167us] +/-   14ms
+^* ntp1.karneval.cz              2   6   377    14  -1019us[ -649us] +/-   16ms
+^+ host-81-200-57-13.ip.nej>     1   7   377    12  +1722us[+1722us] +/-   21ms
+^- pyrrha.fi.muni.cz             2   6   377    14  -1133us[-1133us] +/-   53ms
+[root@vm3 etc]# systemctl restart chronyd.service 
+[root@vm3 etc]# chronyc sources
+MS Name/IP address         Stratum Poll Reach LastRx Last sample               
+===============================================================================
+^? tik.cesnet.cz                 1   6     1     1  -2141us[-2141us] +/-   16ms
+^? tak.cesnet.cz                 1   6     1     1  -3244us[-3244us] +/-   18ms
+[root@vm3 etc]# chronyc sources -v 
+
+  .-- Source mode  '^' = server, '=' = peer, '#' = local clock.
+ / .- Source state '*' = current best, '+' = combined, '-' = not combined,
+| /             'x' = may be in error, '~' = too variable, '?' = unusable.
+||                                                 .- xxxx [ yyyy ] +/- zzzz
+||      Reachability register (octal) -.           |  xxxx = adjusted offset,
+||      Log2(Polling interval) --.      |          |  yyyy = measured offset,
+||                                \     |          |  zzzz = estimated error.
+||                                 |    |           \
+MS Name/IP address         Stratum Poll Reach LastRx Last sample               
+===============================================================================
+^- tik.cesnet.cz                 1   6    17    43  +1326us[+1326us] +/-   14ms
+^* tak.cesnet.cz                 1   6    17    43   +227us[-1315us] +/-   16ms
+
+```
+
+
+
+
+
+***
 ### chronyd
 -chrony deamon
  
