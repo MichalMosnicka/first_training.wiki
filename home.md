@@ -14,7 +14,7 @@ Obsahem praxe bylo:
 ### popis prostredi
 * virtualizace instalována na hostu s operačním systémem debian 12
 
-Instace pot5ebn7ch n8stroju
+Instace potřebných nástrojů
 ```text
 apt install qemu-system libvirt-clients libvirt-daemon-system
 apt install virt-manager
@@ -26,7 +26,7 @@ apt install virt-manager
 
 
 ### Dokumentace probraných celků
-zakladni nastaveni szstemu
+zakladni_nastaveni_systemu
 sluybz procesz
 sprava baliku
 firewall
