@@ -1,6 +1,6 @@
 ## Monitorovací služba zabbix
 
-<img src="images/SCREEN.png>
+<img src="images/SCREEN.png" width="1000">
 
 ***
 
